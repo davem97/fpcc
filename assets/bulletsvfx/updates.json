@@ -26,7 +26,7 @@
   },
   {
     "version": "1.2.0",
-    "title": "Spot Light Muzzle Flash feature, Reworked Muzzle Flash effect, Close Range Tracer Fix",
+    "title": "Spot Light Muzzle Flash feature, Improved Muzzle Flash, Tracer Bug Fix",
     "description": "Brand new spot light feature where as the flash gets closer to an object, a light begins to emit per shot.\n Made the muzzle flash texture and material look much better and more realistic.\n Added more textures for the muzzle flash with slightly different variations.\n Changed close range tracer appearance and code to fix a main issue with these specific tracers altering their positions and rotating when not supposed to, based on player movement."
   },
   {
