@@ -69,17 +69,21 @@
     }
 
     .changelog-content {
-      max-height: 0;
-      overflow: hidden;
-      background-color: #f1f1f1;
-      padding: 0 16px;
-      font-size: 14px;
-      opacity: 0;
-      margin-top: -1px;
-      /* This helps align it tightly with the button when open */
-      transition: max-height 0.3s ease-out, opacity 0.3s ease-out, padding 0.3s ease-out;
-      /* margin-bottom is already removed from here in the previous step, which is correct */
-    }
+    max-height: 0;
+    overflow: hidden;
+    background-color: #f1f1f1;
+    padding: 0 16px;
+    font-size: 14px;
+    opacity: 0;
+    margin-top: -1px;
+
+    /* Thin borders on left and right only */
+    border-left: 1px solid #555;
+    border-right: 1px solid #555;
+    box-sizing: border-box;
+
+    transition: max-height 0.3s ease-out, opacity 0.3s ease-out, padding 0.3s ease-out;
+}
 
     .changelog-content ul {
       padding-left: 24px;
