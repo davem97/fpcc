@@ -85,6 +85,11 @@
     transition: max-height 0.3s ease-out, opacity 0.3s ease-out, padding 0.3s ease-out;
 }
 
+/* Bottom border only on the final changelog text box */
+.changelog-content:last-child.open {
+    border-bottom: 1px solid #555;
+}
+
     .changelog-content ul {
       padding-left: 24px;
       margin: 12px 0;
