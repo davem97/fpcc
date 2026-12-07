@@ -34,4 +34,10 @@
     "title": "Muzzle Sparks Colour Fix and Unity 2022.3.62f2 Compatibility confirmed",
     "description": "Muzzle Sparks had the incorrect colour being displayed so a few small changes were made to its particle system and sparks texture.\n Tested the asset in Unity version 2022.3.62f2 and successfully verified that the effects are all compatible with it.\n Updated documentation to match majority of these new changes."
   }
+  ,
+  {
+    "version": "1.2.2",
+    "title": "---",
+    "description": "---"
+  }
 ]
