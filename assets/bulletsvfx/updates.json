@@ -2,36 +2,36 @@
   {
     "version": "1.0.0",
     "title": "Initial Release",
-    "description": "- Initial release with core features."
+    "description": "Initial release with core features."
   },
   {
     "version": "1.0.1",
     "title": "Tracer Logic Changes",
-    "description": "- Adjusted tracer logic so that they spawn slightly closer to the muzzle more consistently at closer ranges."
+    "description": "Adjusted tracer logic so that they spawn slightly closer to the muzzle more consistently at closer ranges."
   },
   {
     "version": "1.0.2",
     "title": "Bug Fixes with visual appearance of tracers",
-    "description": "- Fixed a rendering issue where tracers would glow right as they expire and disappear"
+    "description": "Fixed a rendering issue where tracers would glow right as they expire and disappear"
   },
   {
     "version": "1.1.0",
     "title": "Small Updates and VFX Visual Adjustments",
-    "description": "- Changed colours for tracers and sparks to make them more visible and tested different post-processing settings for compatibility.\n - Updated the documentation to match the new changes."
+    "description": "Changed colours for tracers and sparks to make them more visible and tested different post-processing settings for compatibility.\n Updated the documentation to match the new changes."
   },
   {
     "version": "1.1.1",
     "title": "Small update to Smoke Trails, more textures added for sparks, flash and smoke effects.",
-    "description": "- Made the smoke trails appear slightly better.\n - Added several textures for sparks, smoke and muzzle flash effects."
+    "description": "Made the smoke trails appear slightly better.\n - Added several textures for sparks, smoke and muzzle flash effects."
   },
   {
     "version": "1.2.0",
     "title": "New Spot Light Muzzle Flash feature, Reworked Muzzle Flash effect, and Close Range Tracer Bug Fix",
-    "description": "- Brand new spot light feature where as the flash gets closer to an object, a light begins to emit per shot.\n - Made the muzzle flash texture and material look much better and more realistic.\n - Added more textures for the muzzle flash with slightly different variations.\n - Changed close range tracer appearance and code to fix a main issue with these specific tracers altering their positions and rotating when not supposed to, based on player movement."
+    "description": "Brand new spot light feature where as the flash gets closer to an object, a light begins to emit per shot.\n Made the muzzle flash texture and material look much better and more realistic.\n Added more textures for the muzzle flash with slightly different variations.\n Changed close range tracer appearance and code to fix a main issue with these specific tracers altering their positions and rotating when not supposed to, based on player movement."
   },
   {
     "version": "1.2.1",
     "title": "Muzzle Sparks Colour Fix and Unity 2022.3.62f2 Compatibility confirmed",
-    "description": "- Muzzle Sparks had the incorrect colour being displayed so a few small changes were made to its particle system and sparks texture.\n - Tested the asset in Unity version 2022.3.62f2 and successfully verified that the effects are all compatible with it.\n - Updated documentation to match majority of these new changes."
+    "description": "Muzzle Sparks had the incorrect colour being displayed so a few small changes were made to its particle system and sparks texture.\n Tested the asset in Unity version 2022.3.62f2 and successfully verified that the effects are all compatible with it.\n Updated documentation to match majority of these new changes."
   }
 ]

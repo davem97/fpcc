@@ -81,9 +81,19 @@
       /* margin-bottom is already removed from here in the previous step, which is correct */
     }
 
+    .changelog-content ul {
+      padding-left: 24px;
+      margin: 12px 0;
+    }
+
+    .changelog-content li {
+      padding-left: 4px;
+      margin-bottom: 8px;
+    }
+
     .changelog-content p {
-    white-space: pre-line;
-}
+      white-space: pre-line;
+    }
 
     .changelog-btn::before {
       content: '+ ';
@@ -205,10 +215,15 @@
           const contentDiv = document.createElement('div');
           contentDiv.classList.add('changelog-content');
 
-          const p = document.createElement('p');
-          p.textContent = entry.description;
+          const ul = document.createElement('ul');
 
-          contentDiv.appendChild(p);
+          entry.description.split('\n').forEach(point => {
+            const li = document.createElement('li');
+            li.textContent = point;
+            ul.appendChild(li);
+          });
+
+          contentDiv.appendChild(ul);
           changelogContainer.appendChild(button);
           changelogContainer.appendChild(contentDiv);
         });
