@@ -126,12 +126,17 @@
           <p>Yes. The demo's HitscanShooter is only an example. In your own weapon script, take a tracer (from a pool or by instantiating the prefab) and call 
             Initialize(muzzle, hitPoint, camera) with your gun's muzzle, the point the shot landed and the player's camera. 
             Add using SwitchbackGames.BulletTracers; at the top of your script.</p>
-          <h4 class="w3-text-teal">Question 2 - ---</h4>
-          <p>Answer 2</p>
-          <h4 class="w3-text-teal">Question 3 - ---</h4>
-          <p>Answer 3</p>
-          <h4 class="w3-text-teal">Question 4 - ---</h4>
-          <p>Answer 4</p>
+          <h4 class="w3-text-teal">Does it work with projectile (non-hitscan) bullets?</h4>
+          <p>Yes. It's set up for hitscan out of the box, but it works with projectile weapons after a few small changes to your own weapon script: call Initialize 
+            when the bullet is fired, using the bullet's expected impact point as the end point. Note that the tracer is drawn as a straight streak, so it 
+            won't curve to follow heavy bullet drop over long distances.</p>
+          <h4 class="w3-text-teal">Why don't I see a tracer when I shoot something very close?</h4>
+          <p>That's intentional. Shots closer than Point Blank Threshold (2 m by default) don't spawn a tracer, because at that distance it would only be a 
+            flicker inside the muzzle flash. Lower the value on the tracer prefab if you'd like tracers even closer.</p>
+          <h4 class="w3-text-teal">How do I change the tracer's colour, length or thickness?</h4>
+          <p>Length and behaviour are on the tracer prefab's VisualTracer component. Thickness is the Line Renderer's width. For colour, change the material 
+            or texture and keep the Line Renderer's own colour solid white. A colour gradient on the Line Renderer can cause flickering colour artefacts 
+            when MSAA (4x or higher) and Bloom are both enabled.</p>
           <h4 class="w3-text-teal">Will the asset become available on Built-in Renderer or HDRP?</h4>
           <p>Not at the moment. The asset is built for the Universal Render Pipeline (URP), which is Unity's recommended pipeline for new projects. 
             Unity has deprecated the Built-in Render Pipeline starting in Unity 6.5 and isn't adding new features to HDRP, so URP is the focus going forward.</p>
