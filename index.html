@@ -194,6 +194,21 @@
     box-sizing: border-box;
 }
 
+.welcome-header {
+    text-align: center;
+    margin: 15px 0;
+    padding: 5px 0;
+}
+
+.welcome-header img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.85));
+}
+
   </style>
 </head>
 
@@ -229,7 +244,9 @@
   <!-- Start of main content -->
   <div class="w3-main main-content-margin">
     <div class="w3-container w3-center welcome-msg-center">
-      <h1>Welcome</h1>
+      <h1 class="welcome-header">
+    <img src="../images/welcome.jpg" alt="Welcome">
+</h1>
       <p>This website contains all the relevant information and links to do with my published assets on the Unity3D
         Asset
         Store.</p>
