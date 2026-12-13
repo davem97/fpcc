@@ -49,6 +49,20 @@
     width: 100%;
 }
 
+    .demo-frame {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      aspect-ratio: 1280 / 758;   /* 720 game + Unity's bottom bar */
+    }
+
+    .demo-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
     .w3-col.m4 {
     display: flex;
     flex: 0 1 30%;
@@ -168,12 +182,9 @@
       <p>Click inside the demo to capture the mouse. Left click to fire, Escape to free the cursor. Best on desktop browsers.</p>
       <p> Note: Performance may slightly differ in the demo version.</p>
 
-      <iframe src="webgl/index.html"
-        width="1280" height="780"
-        scrolling="no"
-        style="border:0; max-width:100%;"
-        allow="fullscreen"
-        title="Bullet Tracers web demo"></iframe>
+            <div class="demo-frame">
+        <iframe src="webgl/index.html" allow="fullscreen" title="Bullet Tracers web demo"></iframe>
+      </div>
 
       <p><a href="webgl/index.html" target="_blank">Open the demo in a new tab</a></p>
     </div>
@@ -185,7 +196,6 @@
     <a href="/fpcc/" style="color: white; text-decoration: none; font-weight: bold;">Switchback Games</a>
   </header>
 
-S
   <!-- Overlay effect when opening sidebar on small screens -->
   <div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu"
     id="myOverlay"></div>
