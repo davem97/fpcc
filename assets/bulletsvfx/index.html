@@ -43,19 +43,19 @@
 
     /* === FLEXBOX EQUAL HEIGHT LAYOUT === */
     .w3-row-padding {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    width: 100%;
-}
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+    }
 
     .w3-col.m4 {
-    display: flex;
-    flex: 0 1 30%;
-    box-sizing: border-box;
-    padding: 0 8px;
-    float: none;
-}
+      display: flex;
+      flex: 0 1 30%;
+      box-sizing: border-box;
+      padding: 0 8px;
+      float: none;
+    }
 
     .w3-light-grey {
       display: flex;
@@ -128,18 +128,27 @@
     }
 
     .vfx-header {
-    text-align: center;
-    margin: 20px 0;
-}
+      text-align: center;
+      margin: 20px 0;
+    }
 
-.vfx-header img {
-    width: 100%;
-    max-width: 900px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-    filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.85));
-}
+    .vfx-header img {
+      width: 100%;
+      max-width: 900px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.85));
+    }
+
+    /* Documentation link under the asset image */
+    .doc-link {
+      text-align: center;
+      margin-top: 10px;
+      /* gap between image and link */
+      font-size: 14px;
+      /* adjust to 10-14 while testing */
+    }
   </style>
 </head>
 
@@ -174,9 +183,8 @@
   <div class="w3-main" style="margin-left:300px">
     <div class="w3-container w3-center" style="padding-top:64px">
       <h1 class="vfx-header">
-    <img src="../images/title_image_vfx.png"
-         alt="Bullet Tracers & Smoke Trails VFX">
-</h1>
+        <img src="../images/title_image_vfx.png" alt="Bullet Tracers & Smoke Trails VFX">
+      </h1>
     </div>
   </div>
 
@@ -185,10 +193,15 @@
       <div class="w3-col m4 w3-margin-bottom">
         <div class="w3-light-grey">
           <img src="/fpcc/assets/images/asset3.jpg" alt="featureOne" style="width:100%">
+          <div class="doc-link">
+            <a href="/fpcc/assets/bulletsvfx/documentation.pdf" target="_blank" rel="noopener">Documentation</a>
+          </div>
           <div class="w3-container">
-            <p>This is a Unity3D asset aimed at providing simple yet effective bullet tracer, smoke trails and other muzzle related effects for different types of projects.</p>
+            <p>This is a Unity3D asset aimed at providing simple yet effective bullet tracer, smoke trails and other
+              muzzle related effects for different types of projects.</p>
 
-            <p>Some of the VFX are made in a way that should be compatible with various Unity versions and can be easily customized to fit your specific needs.</p>
+            <p>Some of the VFX are made in a way that should be compatible with various Unity versions and can be easily
+              customized to fit your specific needs.</p>
           </div>
         </div>
       </div>
@@ -201,7 +214,7 @@
     <a href="/fpcc/" style="color: white; text-decoration: none; font-weight: bold;">Switchback Games</a>
   </header>
 
-S
+  S
   <!-- Overlay effect when opening sidebar on small screens -->
   <div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu"
     id="myOverlay"></div>
